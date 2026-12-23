@@ -28,7 +28,7 @@ export default function Start() {
         
       }*/
       function increaseIndex(){
-        if (elementIndex+1 == infoArray.length) {
+        if (elementIndex+1 === infoArray.length) {
           setElementIndex(0)
         } else {
           setElementIndex(elementIndex+1)
@@ -37,16 +37,16 @@ export default function Start() {
       }
 
       function decreaseIndex(){
-        if (elementIndex-1 == -1) {
+        if (elementIndex-1 === -1) {
           setElementIndex(infoArray.length-1)
         } else {
           setElementIndex(elementIndex-1)
         }
       }
 
-      function switchFocus(){
+      /*function switchFocus(){
         
-      }
+      }*/
 
     function downloadCV (){
       document.getElementById('cvDownload').click();
@@ -65,7 +65,7 @@ export default function Start() {
             being a programmer has taken me on a long journey...
           </p>
           <br/>
-          <button className='button-18' onClick={() =>downloadCV()}> See My CV<a id='cvDownload' href='https://docs.google.com/document/d/1RXp4XvjXQM1w3lA1eIpwSygslRIWaR2u/view' target='_blank' hidden></a></button>
+          <button className='button-18' onClick={() =>downloadCV()}> See My CV<a id='cvDownload' href='https://docs.google.com/document/d/1RXp4XvjXQM1w3lA1eIpwSygslRIWaR2u/view' target='_blank' rel='noreferrer' hidden>CV</a></button>
           <button className='button-18' onClick={()=> focusContact()}>Contact Me</button>
           <br/>
           <div className='infoContainer'>
@@ -73,8 +73,8 @@ export default function Start() {
             {infoArray.map((item,index) => {
               return <div key={index} className={ elementIndex === index ? "infoElementActive" : "infoElementInactive"}>{item}</div>
             })}
-            <a className="prev" onClick={() => decreaseIndex()}>&#10094;</a>
-            <a className="next" onClick={() => increaseIndex()}>&#10095;</a>
+            <a className="prev" href='_blank' rel='noreferrer' onClick={() => decreaseIndex()}>&#10094;</a>
+            <a className="next" href='_blank' rel='noreferrer' onClick={() => increaseIndex()}>&#10095;</a>
           </div>
           <Skills/>
           <Experience/>
