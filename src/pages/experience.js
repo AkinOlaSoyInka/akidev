@@ -1,10 +1,7 @@
 import '../App.css';
 import React from 'react';
-import { useState } from 'react';
 
 export default function Experience(){
-    const [focusBlock, setFocusBlock] = useState('');
-    const [title, changeTitle] = useState('');
 
     const experience = [{
         'title': 'Software Engineer',
