@@ -7,6 +7,15 @@ export default function Experience(){
     const [title, changeTitle] = useState('');
 
     const experience = [{
+        'title': 'Software Engineer',
+        'org':'Policy Monitor/Diegesis',
+        'desc':[
+            'Used Python, C, Openroad and SQL to convert legacy applications',
+            'Maintains databases and ABF applications and requests using SQL and ABF on Linux Systems',
+            'MariaDB Enterprise Server and Enterprise Server Advanced certified'
+        ]
+    },
+        {
         'title': 'Graduate Software Developer',
         'org':'Accenture',
         'desc':[
